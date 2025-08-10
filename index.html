@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Réplica do Layout do YouTube</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__left">
+        <i class="material-icons">menu</i>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg"
+          alt="YouTube Logo"
+          class="header__logo"
+        />
+      </div>
+      <div class="header__center">
+        <input type="text" placeholder="Pesquisar" />
+        <button class="header__search-button">
+          <i class="material-icons">search</i>
+        </button>
+      </div>
+      <div class="header__right">
+        <i class="material-icons">video_call</i>
+        <i class="material-icons">notifications</i>
+        <i class="material-icons">account_circle</i>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="video-section">
+        <div class="video-player">
+          <iframe
+            src="https://www.youtube.com/embed/3Ee0xokxshY?si=hKTjA5faE3bQ28Zq"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <h1 class="video-title">
+          Keyboard Cat 1 Hour (but its only the first part)
+        </h1>
+        <div class="video-details">
+          <div class="channel-info">
+            <img
+              src="assets/img/channels4_profile.jpg"
+              alt="Channel Icon"
+              class="channel-icon"
+            />
+            <div class="channel-name">
+              <strong> OgGhostJelly</strong>
+              <span> 2,89 mil inscritos</span>
+            </div>
+            <button class="subscribe-button">Inscrever-se</button>
+          </div>
+          <div class="video-actions">
+            <button><i class="material-icons">thumb_up</i>12 mil</button>
+            <button><i class="material-icons">share</i> Compartilhar</button>
+            <button><i class="material-icons">download</i> Download</button>
+            <button><i class="material-icons">more_horiz</i></button>
+          </div>
+        </div>
+        <div class="video-description">
+          <strong>521.143 visualizações 20 de ago. de 2021</strong>
+          <p>1 hour of keyboard cat.</p>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="suggested-video">
+          <img
+            src="assets/img/Cat.png"
+            alt="Thumbnail"
+            class="suggested-video__thumbnail"
+          />
+          <div class="suggested-video__details">
+            <h3 class="suggested-video__title">
+              KEYBOARD CAT 4K 60FPS <br>1 hour<br>
+            </h3>
+            <span>Cat</span>
+            <span>16 mil visualizações - há 3 anos</span>
+          </div>
+        </div>
+        <div class="suggested-video">
+          <img
+            src="assets/img/cat 2.png"
+            alt="Thumbnail"
+            class="suggested-video__thumbnail"
+          />
+          <div class="suggested-video__details">
+            <h3 class="suggested-video__title">
+              Happy Happy Happy Cat <br>10 Hours<br>
+            </h3>
+            <span>Speeds30</span>
+            <span>7,5 mi visualizações - há 2 anos</span>
+          </div>
+        </div>
+        <div class="suggested-video">
+          <img
+            src="assets/img/cat 3.png"
+            alt="Thumbnail"
+            class="suggested-video__thumbnail"
+          />
+          <div class="suggested-video__details">
+            <h3 class="suggested-video__title">
+              Nyan Cat 12 hours (8K)
+            </h3>
+            <span>brmbrmcar</span>
+            <span>4,9 mi visualizações - há 8 anos</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,192 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #0f0f0f;
+    color: #fff;
+}
+
+i.material-icons {
+    color: #fff;
+    cursor: pointer;
+}
+
+/* 1. Cabeçalho */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #0f0f0f;
+    border-bottom: 1px solid #303030;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header__left, .header__right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header__logo {
+    height: 25px;
+}
+
+.header__center {
+    display: flex;
+    flex: 0.5;
+    max-width: 600px;
+}
+
+.header__center input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #303030;
+    background-color: #121212;
+    color: #fff;
+    border-radius: 40px 0 0 40px;
+}
+
+.header__search-button {
+    padding: 10px;
+    border: 1px solid #303030;
+    border-left: none;
+    background-color: #222;
+    cursor: pointer;
+    border-radius: 0 40px 40px 0;
+}
+
+/* 2. Corpo Principal */
+.main-content {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* 2.1. Seção do Vídeo */
+.video-section {
+    flex: 1;
+}
+
+.video-player iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 15px;
+    border: none;
+}
+
+.video-title {
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.video-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.channel-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.channel-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.channel-name {
+    display: flex;
+    flex-direction: column;
+}
+
+.channel-name span {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.subscribe-button {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.video-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.video-actions button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #272727;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.video-description {
+    background-color: #272727;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.video-description p {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* 2.2. Barra Lateral (CÓDIGO CORRIGIDO E ALINHADO) */
+.sidebar {
+    width: 400px;
+    display: flex;
+    flex-direction: column; /* ESSENCIAL: Empilha os vídeos na vertical */
+    gap: 10px;             /* ESSENCIAL: Cria o espaço entre eles */
+}
+
+.suggested-video {
+    display: flex;
+    align-items: flex-start; /* ESSENCIAL: Alinha a imagem e o texto pelo topo */
+    gap: 10px;
+    cursor: pointer;
+}
+
+.suggested-video__thumbnail {
+    width: 168px;            /* ESSENCIAL: Tamanho fixo */
+    height: 94px;           /* ESSENCIAL: Tamanho fixo */
+    border-radius: 8px;
+    object-fit: cover;      /* ESSENCIAL: Evita que a imagem se distorça */
+    flex-shrink: 0;         /* Impede que a imagem encolha */
+}
+
+.suggested-video__details {
+    display: flex;
+    flex-direction: column;
+}
+
+.suggested-video__title {
+    font-size: 14px;
+    margin: 0 0 5px 0;
+    font-weight: 500;
+}
+
+.suggested-video__details span {
+    font-size: 12px;
+    color: #aaa;
+}
